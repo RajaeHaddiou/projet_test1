@@ -1,0 +1,261 @@
+/* body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
+.container{
+background-color: blanchedalmond;
+display: flex;
+flex-direction: row;
+justify-content:space-evenly;
+height: 500px;
+width: 500px;
+
+
+}
+
+.box1{
+    width: 100px;
+    height: 100px;
+    background-color: brown;
+}
+
+.box2{
+    width: 100px;
+    height: 100px;
+    background-color: pink;
+}
+
+.box3{
+    width: 100px;
+    height: 100px;
+    background-color: purple;
+} */
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style2.css">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-…yourIntegrityHashHere…" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+    <!-- <div class="container">
+        <div class="box1">box1</div>
+        <div class="box2">box2</div>
+        <div class="box3">box3</div>
+    </div> -->
+    <header>
+        <div class="logo">test</div>
+        <nav class="navbar">
+           <ul>
+            <li><a href="#">home</a></li>
+            <li><a href="./contact.html">contact</a></li>
+            <li><a href="./about.html">about</a></li>
+           </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="section1">
+                <div class="content">
+                    <h1>Rajae Hadioui</h1>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Minima, commodi!</p>
+                </div>
+                <div class="image">
+                    <img src="./flower.JPG" alt="">
+                </div>
+        </section>
+        <section class="section2">
+            <article class="article1">
+                <div class="icon">
+                    <i class="fa-brands fa-html5">
+                    </i></div>
+                <div class="content">
+                    <h3>html</h3>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Culpa, maxime.</p>
+                </div>
+            </article>
+            <article class="article1">
+                 <div class="icon">
+                    <i class="fa-brands fa-html5">
+                    </i></div>
+                <div class="content">
+                    <h3>html</h3>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Culpa, maxime.</p>
+                </div>
+            </article>
+            <article class="article1">
+                 <div class="icon">
+                    <i class="fa-brands fa-html5">
+                    </i></div>
+                <div class="content">
+                    <h3>html</h3>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Culpa, maxime.</p>
+                </div>
+            </article>
+        </section>
+    </main>
+    <footer> &copy; noura 2025</footer>
+</body>
+</html>
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+header{
+    display: flex;
+    background: linear-gradient(to right , pink,rgb(249, 48, 81));
+    height: 70px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    margin: 20px;
+    padding: 20px;
+    color: white;
+    font-size: 18px;
+    font-family: sans-serif;
+    text-transform: uppercase;
+}
+
+.navbar{
+    
+    width: 50%;
+    height: 20px;
+    
+}
+
+.navbar ul {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.navbar ul li {
+    list-style: none;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: white;
+    font-family: sans-serif;
+    font-size: 18px;
+    text-transform: uppercase;
+}
+
+.navbar ul li a:hover{
+    color: red;
+    border-bottom: solid 2px red;
+}
+main{
+    background-color: #f8e9f4;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction:column ;
+    align-items: center;
+
+}
+
+.section1 {
+    margin-top: 10px;
+    background: linear-gradient(to bottom , pink,rgb(249, 48, 81));
+    width: 90%;
+    height: 400px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.image img {
+    width:250px;
+    border-radius: 50%;
+        
+}
+    .image img:hover {
+        width: 270px;
+}
+.section1 .content h1 {
+    text-align: center;
+    color: white;
+    text-transform: uppercase;
+
+}
+.section1 .content p {
+    text-align: center;
+    margin-top: 10px;
+    color: white;
+    font-size: 17px;
+}
+.section2{
+    margin-top: 20px;
+    background: linear-gradient(to top , pink,rgb(249, 48, 81));
+    width: 90%;
+    height: 400px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+
+
+.section2 .article1{
+    background-color: red;
+    width: 400px;
+    height: 300px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.section2 .article1 .content h3{
+    font-family: sans-serif;
+    text-transform:uppercase;
+    font-size: 20px;
+    color: rgb(209, 196, 14);
+}
+.section2 .article1 .content p {
+    font-size:20px;
+    font-family: sans-serif;
+    font-weight: 60px;
+    text-align: center;
+    color: azure;
+
+}
+.section2 .article2{
+    border-radius: 12px;
+    background-color:green;
+    width: 400px;
+    height: 300px;
+
+}
+.section2 .article3{
+    border-radius: 12px;
+    background-color:blue;
+    width: 400px;
+    height: 300px;
+}
+.section2 .article1 .content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.section2 .article1 .icon  .fa-html5{
+    width: 100px;
+    height: 100px;
+    font-size: 100px;
+    color: white;
+    padding-left: 20px;
+}
+footer
